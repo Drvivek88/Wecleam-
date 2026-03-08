@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Contact & Book | We Clean Housekeeping Services</title>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start}
+.con-box{background:var(--white);border:1.5px solid var(--border);border-radius:16px;padding:2.5rem}
+.con-box h3{font-family:Syne,sans-serif;font-size:1.3rem;font-weight:800;color:var(--dark);margin-bottom:.5rem}
+.con-box p{font-size:.88rem;color:var(--gray);line-height:1.75;margin-bottom:2rem}
+.field{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1.1rem}
+.field label{font-size:.75rem;font-weight:700;color:var(--dark);letter-spacing:.04em;text-transform:uppercase}
+.field input,.field select,.field textarea{
+  padding:.82rem 1rem;border:1.5px solid var(--border);border-radius:8px;
+  background:var(--light);font-family:inherit;font-size:.88rem;color:var(--dark);
+  outline:none;resize:none;transition:border-color .2s,box-shadow .2s;width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(11,122,106,.1)}
+.field input::placeholder,.field textarea::placeholder{color:#bbb}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.submit-btn{width:100%;padding:1rem;background:var(--teal);color:#fff;border:none;border-radius:9px;font-family:inherit;font-size:.95rem;font-weight:700;cursor:pointer;transition:all .2s;margin-top:.5rem}
+.submit-btn:hover{background:var(--teal-d);box-shadow:0 10px 30px rgba(11,122,106,.3)}
+.info-card{background:var(--white);border:1.5px solid var(--border);border-radius:14px;padding:1.5rem;display:flex;align-items:flex-start;gap:1rem;margin-bottom:1rem;transition:all .2s}
+.info-card:hover{border-color:var(--teal-l);box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.info-icon{width:44px;height:44px;background:var(--teal-l);border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.info-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:var(--gray);margin-bottom:.2rem}
+.info-val{font-size:.92rem;font-weight:700;color:var(--dark);line-height:1.4}
+.info-sub{font-size:.78rem;color:var(--gray);margin-top:.2rem}
+.wa-contact{display:flex;align-items:center;gap:.7rem;background:#25D366;color:#fff;padding:1rem 1.5rem;border-radius:11px;text-decoration:none;font-weight:700;font-size:.92rem;transition:all .2s;margin-top:1.5rem;justify-content:center}
+.wa-contact:hover{background:#1aad55;transform:translateY(-2px);box-shadow:0 10px 28px rgba(37,211,102,.35)}
+.success-msg{display:none;background:var(--teal-l);color:var(--teal);padding:1.2rem;border-radius:9px;font-weight:600;font-size:.88rem;margin-top:1rem;border:1.5px solid rgba(11,122,106,.2);text-align:center}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-brand">
+    <div class="nav-logo-box">🧹</div>
+    <div class="nav-title">We Clean Housekeeping<small>Professional Services · Noida</small></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" id="nav-home">Home</a></li>
+    <li><a href="services.html" id="nav-services">Services</a></li>
+    <li><a href="gallery.html" id="nav-gallery">Gallery</a></li>
+    <li><a href="contact.html" id="nav-contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <div class="nav-rating">⭐ 4.9 · 136 Reviews</div>
+    <a href="https://wa.me/918750094616" target="_blank" class="btn-wa">💬 WhatsApp</a>
+  </div>
+</nav>
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Contact & Book</span></div>
+  <span class="tag">Get In Touch</span>
+  <h1>Book a Service<br>or Send Enquiry</h1>
+  <p>We're available 24 hours, 7 days a week. Call, WhatsApp or fill the form below — we respond promptly.</p>
+</div>
+
+<section style="padding:5rem 7%;background:var(--light)">
+  <div class="contact-grid">
+
+    <!-- LEFT: CONTACT INFO -->
+    <div class="rv">
+      <span class="tag">Reach Us Directly</span>
+      <h2 class="sh" style="margin-bottom:.8rem">Contact Details</h2>
+      <p class="sub" style="margin-bottom:2rem">Multiple ways to reach us — we're always available.</p>
+
+      <div class="info-card rv">
+        <div class="info-icon">📞</div>
+        <div>
+          <div class="info-label">Phone</div>
+          <div class="info-val"><a href="tel:08750094616" style="color:var(--dark);text-decoration:none">08750094616</a></div>
+          <div class="info-sub">Tap to call directly</div>
+        </div>
+      </div>
+      <div class="info-card rv d1">
+        <div class="info-icon">💬</div>
+        <div>
+          <div class="info-label">WhatsApp</div>
+          <div class="info-val">+91 87500 94616</div>
+          <div class="info-sub">Fastest response via WhatsApp</div>
+        </div>
+      </div>
+      <div class="info-card rv d2">
+        <div class="info-icon">📍</div>
+        <div>
+          <div class="info-label">Office Address</div>
+          <div class="info-val">3rd Floor, Tower-C 319, Noida One IT Park</div>
+          <div class="info-sub">B-8, Sector 62, Noida, Uttar Pradesh 201309</div>
+        </div>
+      </div>
+      <div class="info-card rv d3">
+        <div class="info-icon">🕐</div>
+        <div>
+          <div class="info-label">Working Hours</div>
+          <div class="info-val">Open 24 Hours</div>
+          <div class="info-sub">7 Days a Week · No holidays</div>
+        </div>
+      </div>
+      <div class="info-card rv">
+        <div class="info-icon">⭐</div>
+        <div>
+          <div class="info-label">Google Rating</div>
+          <div class="info-val">4.9 / 5.0 ★★★★★</div>
+          <div class="info-sub">Based on 136 verified reviews</div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/918750094616" target="_blank" class="wa-contact rv">
+        💬 Chat on WhatsApp Now
+      </a>
+
+      <!-- Google Map Embed -->
+      <div style="margin-top:2rem;border-radius:14px;overflow:hidden;border:1.5px solid var(--border)" class="rv">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.0!2d77.3718!3d28.6275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5f9b9b9b9b9%3A0x0!2sNoida+One+IT+Park+Sector+62!5e0!3m2!1sen!2sin!4v1"
+          width="100%" height="220" style="border:0;display:block" allowfullscreen=""
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- RIGHT: BOOKING FORM -->
+    <div class="con-box rv d1">
+      <h3>📋 Book a Service / Send Enquiry</h3>
+      <p>Fill in the details below and we'll get back to you within 2 hours. Fields marked * are required.</p>
+
+      <div class="form-row">
+        <div class="field">
+          <label>First Name *</label>
+          <input type="text" id="fname" placeholder="Rahul" required/>
+        </div>
+        <div class="field">
+          <label>Last Name *</label>
+          <input type="text" id="lname" placeholder="Sharma" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label>Phone Number *</label>
+          <input type="tel" id="phone" placeholder="+91 98765 43210" required/>
+        </div>
+        <div class="field">
+          <label>Email Address</label>
+          <input type="email" id="email" placeholder="you@email.com"/>
+        </div>
+      </div>
+      <div class="field">
+        <label>Service Required *</label>
+        <select id="service" required>
+          <option value="" disabled selected>-- Select a Service --</option>
+          <option>Office / Commercial Cleaning</option>
+          <option>Residential Cleaning</option>
+          <option>Deep Cleaning</option>
+          <option>Marble & Floor Care</option>
+          <option>Glass & Window Cleaning</option>
+          <option>Post-Construction Cleanup</option>
+          <option>Regular Housekeeping (Monthly Contract)</option>
+          <option>Other / Not Sure</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label>Property Type</label>
+          <select id="proptype">
+            <option value="" disabled selected>Select type</option>
+            <option>Apartment / Flat</option>
+            <option>Independent House / Villa</option>
+            <option>Office / Corporate</option>
+            <option>Retail / Showroom</option>
+            <option>IT Park / Commercial Complex</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Preferred Date</label>
+          <input type="date" id="date"/>
+        </div>
+      </div>
+      <div class="field">
+        <label>Location in Noida *</label>
+        <input type="text" id="location" placeholder="e.g. Sector 62, Noida" required/>
+      </div>
+      <div class="field">
+        <label>Additional Details</label>
+        <textarea id="msg" rows="4" placeholder="Tell us about your space, approximate area (sq ft), any specific requirements..."></textarea>
+      </div>
+      <div class="field">
+        <label>How did you hear about us?</label>
+        <select id="source">
+          <option value="" disabled selected>Select source</option>
+          <option>Google Search</option>
+          <option>Google Maps</option>
+          <option>WhatsApp</option>
+          <option>Friend / Referral</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <button class="submit-btn" onclick="submitForm()">📩 Submit Enquiry →</button>
+      <div class="success-msg" id="successMsg">✅ Thank you! Your enquiry has been received. We'll contact you within 2 hours. You can also reach us directly on WhatsApp: +91 87500 94616</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding:5rem 7%;background:var(--white)">
+  <div class="rv" style="text-align:center;margin-bottom:3rem">
+    <span class="tag">FAQs</span>
+    <h2 class="sh">Frequently Asked Questions</h2>
+  </div>
+  <div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:1rem">
+    <div class="rv" style="border:1.5px solid var(--border);border-radius:12px;overflow:hidden">
+      <button onclick="toggleFaq(this)" style="width:100%;padding:1.2rem 1.5rem;background:var(--white);border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:inherit;font-size:.92rem;font-weight:700;color:var(--dark);text-align:left">
+        <span>Are you available 24 hours a day?</span><span style="font-size:1.2rem;transition:transform .3s;flex-shrink:0">+</span>
+      </button>
+      <div style="display:none;padding:0 1.5rem 1.2rem;font-size:.88rem;color:var(--gray);line-height:1.75">Yes! We Clean Housekeeping Services operates 24 hours a day, 7 days a week — including public holidays. You can call or WhatsApp us anytime.</div>
+    </div>
+    <div class="rv" style="border:1.5px solid var(--border);border-radius:12px;overflow:hidden">
+      <button onclick="toggleFaq(this)" style="width:100%;padding:1.2rem 1.5rem;background:var(--white);border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:inherit;font-size:.92rem;font-weight:700;color:var(--dark);text-align:left">
+        <span>Do you serve both residential and commercial clients?</span><span style="font-size:1.2rem;transition:transform .3s;flex-shrink:0">+</span>
+      </button>
+      <div style="display:none;padding:0 1.5rem 1.2rem;font-size:.88rem;color:var(--gray);line-height:1.75">Absolutely. We serve IT parks, corporate offices, retail showrooms, luxury residences, apartments and more across Noida.</div>
+    </div>
+    <div class="rv" style="border:1.5px solid var(--border);border-radius:12px;overflow:hidden">
+      <button onclick="toggleFaq(this)" style="width:100%;padding:1.2rem 1.5rem;background:var(--white);border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:inherit;font-size:.92rem;font-weight:700;color:var(--dark);text-align:left">
+        <span>Do you bring your own cleaning equipment?</span><span style="font-size:1.2rem;transition:transform .3s;flex-shrink:0">+</span>
+      </button>
+      <div style="display:none;padding:0 1.5rem 1.2rem;font-size:.88rem;color:var(--gray);line-height:1.75">Yes, our team arrives fully equipped with professional-grade cleaning machines, eco-friendly products and all necessary materials.</div>
+    </div>
+    <div class="rv" style="border:1.5px solid var(--border);border-radius:12px;overflow:hidden">
+      <button onclick="toggleFaq(this)" style="width:100%;padding:1.2rem 1.5rem;background:var(--white);border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:inherit;font-size:.92rem;font-weight:700;color:var(--dark);text-align:left">
+        <span>How do I get a price quote?</span><span style="font-size:1.2rem;transition:transform .3s;flex-shrink:0">+</span>
+      </button>
+      <div style="display:none;padding:0 1.5rem 1.2rem;font-size:.88rem;color:var(--gray);line-height:1.75">Simply fill the enquiry form above or WhatsApp us. We'll assess your requirements and provide a transparent quote — no hidden charges.</div>
+    </div>
+    <div class="rv" style="border:1.5px solid var(--border);border-radius:12px;overflow:hidden">
+      <button onclick="toggleFaq(this)" style="width:100%;padding:1.2rem 1.5rem;background:var(--white);border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:inherit;font-size:.92rem;font-weight:700;color:var(--dark);text-align:left">
+        <span>How quickly can you start the service?</span><span style="font-size:1.2rem;transition:transform .3s;flex-shrink:0">+</span>
+      </button>
+      <div style="display:none;padding:0 1.5rem 1.2rem;font-size:.88rem;color:var(--gray);line-height:1.75">In most cases we can schedule same-day or next-day service. Contact us and we'll confirm the earliest available slot.</div>
+    </div>
+    <div class="rv" style="border:1.5px solid var(--border);border-radius:12px;overflow:hidden">
+      <button onclick="toggleFaq(this)" style="width:100%;padding:1.2rem 1.5rem;background:var(--white);border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:inherit;font-size:.92rem;font-weight:700;color:var(--dark);text-align:left">
+        <span>Is post-construction cleaning different from regular cleaning?</span><span style="font-size:1.2rem;transition:transform .3s;flex-shrink:0">+</span>
+      </button>
+      <div style="display:none;padding:0 1.5rem 1.2rem;font-size:.88rem;color:var(--gray);line-height:1.75">Yes — post-construction cleaning requires specialized equipment and techniques to remove cement dust, paint residue and construction debris. We have a dedicated team for this.</div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="ft-grid">
+    <div>
+      <div class="ft-brand"><div class="ic">🧹</div><div class="nm">We Clean Housekeeping Services</div></div>
+      <p class="ft-desc">Professional cleaning for homes, offices & commercial spaces across Noida. Available 24 hours, 7 days a week.</p>
+      <div class="ft-rat"><span class="s">★★★★★</span> 4.9 · 136 Google Reviews</div>
+    </div>
+    <div class="ft-col"><h4>Services</h4><ul>
+      <li><a href="services.html">Office Cleaning</a></li><li><a href="services.html">Residential</a></li>
+      <li><a href="services.html">Deep Cleaning</a></li><li><a href="services.html">Marble & Floor</a></li>
+    </ul></div>
+    <div class="ft-col"><h4>Pages</h4><ul>
+      <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div class="ft-col"><h4>Contact</h4><ul>
+      <li><a href="tel:08750094616">📞 08750094616</a></li>
+      <li><a href="https://wa.me/918750094616">💬 WhatsApp</a></li>
+      <li><a href="contact.html">Send Enquiry</a></li>
+    </ul></div>
+  </div>
+  <div class="ft-bottom">
+    <span>© 2025 We Clean Housekeeping Services · Sector 62, Noida UP 201309</span>
+    <span>Open 24/7 · 4.9★ Google Rated</span>
+  </div>
+</footer>
+<a href="https://wa.me/918750094616" target="_blank" class="wa-sticky"><span class="wa-tooltip">Chat with us!</span>💬</a>
+<script>
+function submitForm() {
+  const fname = document.getElementById('fname').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const service = document.getElementById('service').value;
+  const location = document.getElementById('location').value.trim();
+  if (!fname || !phone || !service || !location) {
+    alert('Please fill in all required fields (Name, Phone, Service, Location).');
+    return;
+  }
+  const msg = document.getElementById('successMsg');
+  msg.style.display = 'block';
+  msg.scrollIntoView({behavior:'smooth',block:'center'});
+  // In a real deployment, you'd POST to a backend or use Formspree/EmailJS here
+}
+function toggleFaq(btn) {
+  const content = btn.nextElementSibling;
+  const icon = btn.querySelector('span:last-child');
+  const isOpen = content.style.display === 'block';
+  content.style.display = isOpen ? 'none' : 'block';
+  icon.style.transform = isOpen ? '' : 'rotate(45deg)';
+  icon.textContent = isOpen ? '+' : '×';
+}
+</script>
+<script>
+const rv = document.querySelectorAll('.rv');
+const io = new IntersectionObserver(e => e.forEach(x => { if(x.isIntersecting){x.target.classList.add('show');io.unobserve(x.target);}}),{threshold:0.08});
+rv.forEach(el => io.observe(el));
+const page = location.pathname.split('/').pop() || 'index.html';
+const map = {'index.html':'nav-home','services.html':'nav-services','gallery.html':'nav-gallery','contact.html':'nav-contact'};
+if(map[page]){const el=document.getElementById(map[page]);if(el)el.classList.add('active');}
+</script></body></html>
